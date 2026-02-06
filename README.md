@@ -49,6 +49,9 @@ python .\src\main_gui.py
 - 設定を保存
 - 「監視開始」
 
+※ `src/main.py` はデバッグ・動作確認用のコンソール起動版です。  
+通常はGUI版（`src/main_gui.py`）の使用を想定しています。
+
 
 ## exeで起動する方法(任意)
 `dist/SecureFolderWatcher.exe`を起動します。
