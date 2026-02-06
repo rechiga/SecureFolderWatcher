@@ -1,0 +1,26 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env
+.venv/
+venv/
+
+# ===== Build / Distribution =====
+dist/
+build/
+*.spec
+
+# ===== Runtime outputs =====
+logs/
+test_watch/
+
+# ===== Secrets =====
+config/settings.json
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
